@@ -1,144 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" 
-content="width=device-width, initialscale=1.0">
- <title>Kolhapur Tourism - Official Guide</
-title>
- <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kolhapur Tourism - Official Guide</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #f4f6f9; color: #333; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #d9534f, #b52b27); color: #fff; text-align: center; padding: 2rem 1rem; }
+    main { max-width: 960px; margin: 1.5rem auto; padding: 0 1rem; }
+    h2 { text-align: center; color: #b52b27; margin-bottom: 1rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .card { background: #fff; border-radius: 8px; padding: 1.25rem; box-shadow: 0 3px 8px rgba(0,0,0,0.08); }
+    .card h3 { color: #d9534f; margin-bottom: 0.4rem; }
+    .cta { text-align: center; margin-top: 2rem; }
+    button { background: #d9534f; color: #fff; border: none; padding: 0.75rem 1.4rem; border-radius: 5px; font-size: 1rem; }
+    #msg { margin-top: 0.75rem; font-weight: bold; color: #2c7a7b; }
+    footer { background: #222; color: #ccc; text-align: center; padding: 1.25rem; margin-top: 2.5rem; }
+  </style>
 </head>
 <body>
- <header>
- <h1>Welcome to Kolhapur Tourism</h1>
- <p>Explore the Historical & Cultural Capital 
-of Maharashtra</p>
- <nav>
- <a href="#places">Top Places</a>
- <a href="#info">Visitor Info</a>
- </nav>
- </header>
- <main id="places">
- <h2>Must-Visit Destinations</h2>
- <div class="card-container">
- <div class="card">
- <h3>Mahalaxmi Temple</h3>
- <p>One of the Shakti Peethas, 
-renowned for its intricate Hemadpanthi architecture and spiritual heritage.</p>
- </div>
- <div class="card">
- <h3>Rankala Lake</h3>
- <p>A scenic historic lake built by 
-Chhatrapati Shahu Maharaj, famous for 
-evening walks and local street food.</p>
- </div>
- <div class="card">
- <h3>Panhala Fort</h3>
- <p>A majestic hill fort offering 
-panoramic Sahyadri views and rich Maratha 
-history.</p>
- </div>
- </div>
- <section id="info" class="cta-section">
- <button onclick="showGreeting()">Plan 
-Your Visit</button>
- <p id="message"></p>
- </section>
- </main>
- <footer>
- <p>&copy; 2026 Kolhapur Tourism | Hosted 
-on GitHub Pages</p>
- </footer>
- <script src="js/script.js"></script></body>
+  <header>
+    <h1>Welcome to Kolhapur Tourism</h1>
+    <p>Explore the Historical &amp; Cultural Capital of Maharashtra</p>
+  </header>
+  <main>
+    <h2>Must-Visit Destinations</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Mahalaxmi Temple</h3>
+        <p>Historic Shakti Peetha known for Hemadpanthi architecture.</p>
+      </div>
+      <div class="card">
+        <h3>Rankala Lake</h3>
+        <p>Scenic lake ideal for evening walks and local snacks.</p>
+      </div>
+      <div class="card">
+        <h3>Panhala Fort</h3>
+        <p>Hill fort with Sahyadri views and Maratha history.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <button type="button" onclick="showGreeting()">Plan Your Visit</button>
+      <p id="msg"></p>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kolhapur Tourism | Maintainer: @sonadlokare-del</p>
+  </footer>
+  <script>
+    function showGreeting() {
+      document.getElementById("msg").textContent =
+        "Welcome! Best time to visit Kolhapur is between October and March.";
+    }
+  </script>
+</body>
 </html>
-* {
- box-sizing: border-box;
- margin: 0;
- padding: 0;
- font-family: 'Segoe UI', Tahoma, Geneva, 
-Verdana, sans-serif;
-}
-body {
- background-color: #f4f6f9;
- color: #333;
- line-height: 1.6;
-}
-header {
- background: linear-gradient(135deg, 
-#d9534f, #b52b27);
- color: white;
- text-align: center;
- padding: 2.5rem 1rem;
-}
-nav {
- margin-top: 1rem;
-}nav a {
- color: #fff;
- text-decoration: none;
- margin: 0 15px;
- font-weight: bold;
- border-bottom: 2px solid transparent;
-}
-nav a:hover {
- border-bottom: 2px solid #fff;
-}
-main {
- max-width: 1000px;
- margin: 2rem auto;
- padding: 0 1rem;
-}
-h2 {
- text-align: center;
- margin-bottom: 1.5rem;
- color: #b52b27;
-}
-.card-container {
- display: flex;
- gap: 20px;
- flex-wrap: wrap; justify-content: center;
-}
-.card {
- background: white;
- border-radius: 8px;
- box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
- padding: 1.5rem;
- flex: 1 1 280px;
-}
-.card h3 {
- color: #d9534f;
- margin-bottom: 0.5rem;
-}
-.cta-section {
- text-align: center;
- margin-top: 2.5rem;
-}
-button {
- background-color: #d9534f;
- color: white;
- border: none;
- padding: 12px 24px;
- font-size: 1rem;
- border-radius: 5px;
- cursor: pointer;}
-button:hover {
- background-color: #b52b27;
-}
-#message {
- margin-top: 1rem;
- font-weight: bold;
- color: #2c7a7b;
-}
-footer {
- text-align: center;
- padding: 1.5rem;
- background-color: #222;
- color: #ccc;
- margin-top: 3rem;
-}
-function showGreeting() {
- const msgElement = 
-document.getElementById("message");
- msgElement.textContent = "Welcome! Best 
-time to visit Kolhapur is between October and 
-March.";
-}
